@@ -116,3 +116,54 @@ Project photographs and dashboard screenshots can be added under `media/images/`
 ## Project status
 
 This package organizes the source supplied for the project. It is not a claim that the extracted code has been compiled or validated on the target hardware.
+
+## Project Gallery
+
+### SCORBOT ER-2U Robotic Arm
+
+The following photographs show the SCORBOT ER-2U robotic arm from multiple viewpoints.
+
+<p align="center">
+  <img src="media/images/scorbot-hardware-view-01.webp" alt="SCORBOT ER-2U robotic arm - angled view" width="32%">
+  <img src="media/images/scorbot-hardware-view-02.webp" alt="SCORBOT ER-2U robotic arm - front view" width="32%">
+  <img src="media/images/scorbot-hardware-view-03.webp" alt="SCORBOT ER-2U robotic arm - close view" width="32%">
+</p>
+
+<p align="center">
+  <img src="media/images/scorbot-hardware-view-04.webp" alt="SCORBOT ER-2U robotic arm - rear view" width="32%">
+  <img src="media/images/scorbot-hardware-view-05.webp" alt="SCORBOT ER-2U robotic arm - side view" width="32%">
+  <img src="media/images/scorbot-hardware-view-06.webp" alt="SCORBOT ER-2U robotic arm - alternate side view" width="32%">
+</p>
+
+### Dashboard-Based Manual Control
+
+The project includes a web dashboard for real-time manual control of the robotic arm.
+
+<p align="center">
+  <img src="media/screenshots/dashboard-control-demonstration.webp" alt="SCORBOT ER-2U dashboard control demonstration" width="85%">
+</p>
+
+### Web Dashboard Interface
+
+The dashboard provides individual controls and PWM adjustment for the six motor channels.
+
+<p align="center">
+  <img src="media/screenshots/web-dashboard-motor-control.webp" alt="Web dashboard with six motor controls and PWM sliders" width="85%">
+</p>
+
+### Motor Driver and Wiring Assembly
+
+The electronics assembly connects the ESP32 controller to the motor-driver circuitry.
+
+<p align="center">
+  <img src="media/images/motor-driver-and-wiring-assembly.webp" alt="Motor driver boards and wiring assembly" width="75%">
+</p>
+
+### Hand-Gesture Control Demonstration
+
+The computer-vision interface uses hand gestures to interact with the robotic arm control system.
+
+<p align="center">
+  <img src="media/images/hand-gesture-control-demonstration.webp" alt="Hand gesture control demonstration with the SCORBOT arm" width="75%">
+</p>
+
